@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Account Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Bank Account Management</h1>
+    <main id="container">
+        <h2>This is your balance</h2>
+        <p id="balance">balance</p>
+        <button id="depositeBtn">Deposite</button>
+        <button id="widthrawBtn">Widthraw</button>
+    </main>
+    <section id="widthrawSection" class="hidden">
+        <label for="widthrawInput">Type a number</label>
+        <input id="widthrawInput" type="number">
+        <button id="submitWidthraw">Submit</button>
+    </section>
+    <section id="depositeSection" class="hidden">
+        <label for="depositInput">Type a number</label>
+        <input id="depositInput" type="number">
+        <button id="submitdeposit">Submit</button>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+</html>
